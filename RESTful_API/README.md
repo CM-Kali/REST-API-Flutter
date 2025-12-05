@@ -1,16 +1,19 @@
-# practice01
+# Flutter RESTful API Project
 
-A new Flutter project.
+This project demonstrates how to integrate **RESTful APIs** in Flutter using **GET** and **POST** methods. It also covers handling **simple and complex JSON structures** with Dart model classes.  
+The project is still in progress and not yet fully completed.
 
-## Getting Started
+## Features
+- REST API integration using:
+  - **GET** method (Fetch data)
+  - **POST** method (Send/Create data)
+  - **PUT**
+  - **DELETE**
+- Handling **simple & complex JSON** responses
+- Converting JSON into **Dart model classes**
+- Displaying API data in a clean Flutter UI
+- Work-in-progress architecture for scalable API handling
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Status
+🚧 **Work in Progress**  
+More features, API methods, and improvements will be added soon.
